@@ -1,0 +1,80 @@
+using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody2D))]
+public class PlatformerMotor2D : MonoBehaviour
+{
+    [Header("Movement Settings")]
+    [Tooltip("Horizontal movement speed")]
+    [SerializeField] private float moveSpeed = 7f;
+
+    [Tooltip("Initial upward vertical velocity")]
+    [SerializeField] private float jumpForce = 12f;
+
+    [Header("Ground Check Settings")]
+    [SerializeField] private Transform groundCheck;
+
+    [SerializeField] private float groundRadius = 0.15f;
+
+    [Tooltip("Layers treated as ground or platforms.")]
+    [SerializeField] private LayerMask groundLayer;
+
+    private Rigidbody2D _rb;
+    private float _horizontalInput;
+    private bool _isGrounded;
+
+    public float CurrentHorizontalInput => _horizontalInput;
+    public bool IsGrounded => _isGrounded;
+
+    private void Awake()
+    {
+        _rb = GetComponent<Rigidbody2D>();
+    }
+
+    private void Update()
+    {
+        if (groundCheck != null)
+        {
+            _isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundRadius, groundLayer);
+        }
+        else
+        {
+            _isGrounded = false;
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        _rb.linearVelocity = new Vector2(_horizontalInput * moveSpeed, _rb.linearVelocity.y);
+
+        if (_horizontalInput > 0.01f)
+        {
+            transform.localScale = new Vector3(1f, 1f, 1f);
+        }
+        else if (_horizontalInput < -0.01f)
+        {
+            transform.localScale = new Vector3(-1f, 1f, 1f);
+        }
+    }
+
+    public void SetHorizontalMove(float input)
+    {
+        _horizontalInput = Mathf.Clamp(input, -1f, 1f);
+    }
+
+    public void TryJump()
+    {
+        if (_isGrounded)
+        {
+            _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, jumpForce);
+            _isGrounded = false;
+        }
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        if (groundCheck == null) return;
+
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(groundCheck.position, groundRadius);
+    }
+}
