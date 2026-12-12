@@ -21,13 +21,17 @@ public class PlatformerMotor2D : MonoBehaviour
     private Rigidbody2D _rb;
     private float _horizontalInput;
     private bool _isGrounded;
-
+    private Animator animator;
+    private bool jumped;
+    private SantaCommandReceiver command;
     public float CurrentHorizontalInput => _horizontalInput;
     public bool IsGrounded => _isGrounded;
 
     private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
+        animator = GetComponentInChildren<Animator>();
+        command = GetComponent<SantaCommandReceiver>();
     }
 
     private void Update()
@@ -39,6 +43,19 @@ public class PlatformerMotor2D : MonoBehaviour
         else
         {
             _isGrounded = false;
+
+        }
+        //if(animator != null)
+        //{
+        //    animator.SetBool("Jumped", IsGrounded);
+        //}
+        if (IsGrounded && !jumped)
+        {
+            animator.SetBool("Jumped", true);
+            if(command != null)
+            {
+                command.jump = false;
+            }
         }
     }
 
@@ -67,9 +84,20 @@ public class PlatformerMotor2D : MonoBehaviour
         {
             _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, jumpForce);
             _isGrounded = false;
+            animator.SetBool("Jumped", false);
+            if(command != null)
+            {
+                command.jump = true;
+            }
+            jumped = true;
+            Invoke("checkLand", 1);
         }
+        
     }
-
+    private void checkLand()
+    {
+        jumped = false;
+    }
     private void OnDrawGizmosSelected()
     {
         if (groundCheck == null) return;
