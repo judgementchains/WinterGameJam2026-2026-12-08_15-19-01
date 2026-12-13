@@ -803,25 +803,25 @@ Tilemap:
   m_TileMatrixArray:
   - m_RefCount: 0
     m_Data:
-      e00: 3.6232e-41
+      e00: 2.6214236e-38
       e01: 0
       e02: 1e-45
-      e03: 6.2500076
-      e10: 1e-45
+      e03: 3.388136e-19
+      e10: 1e-44
       e11: 0
       e12: 0
-      e13: 7.44e-43
-      e20: 1.0378778e+33
-      e21: 6.2500076
-      e22: -2.582306e-29
-      e23: -1.4183079e-18
-      e30: 4.5908e-41
-      e31: 7.44e-43
-      e32: 7.47e-43
-      e33: 7.44e-43
+      e13: 4.53e-43
+      e20: -9.083832e+36
+      e21: 3.388136e-19
+      e22: -2.5770772e-29
+      e23: -1.0474663e-18
+      e30: 4.5912e-41
+      e31: 4.53e-43
+      e32: 4.55e-43
+      e33: 4.53e-43
   m_TileColorArray:
   - m_RefCount: 0
-    m_Data: {r: -1.4183037e-18, g: -1.4183037e-18, b: -1.4183037e-18, a: -1.4183037e-18}
+    m_Data: {r: -1.0474621e-18, g: -1.0474621e-18, b: -1.0474621e-18, a: -1.0474621e-18}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5069,9 +5069,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1854693534}
     m_Modifications:
+    - target: {fileID: 606181887947098713, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1123653656815930886, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
       propertyPath: moveSpeed
-      value: 4
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1269221449284793229, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
       propertyPath: m_Name
@@ -5079,7 +5083,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3799186631497676524, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 16.03
+      value: 15.86
       objectReference: {fileID: 0}
     - target: {fileID: 3799186631497676524, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
       propertyPath: m_LocalPosition.y
@@ -5120,6 +5124,10 @@ PrefabInstance:
     - target: {fileID: 4824154035906991343, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
       propertyPath: CrouchButton
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 5946776244573363798, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
