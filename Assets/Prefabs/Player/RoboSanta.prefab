@@ -227,10 +227,11 @@ MonoBehaviour:
   moveSpeed: 5
   jumpForce: 12
   groundCheck: {fileID: 9099549115670492086}
-  groundRadius: 0.15
+  groundRadius: 0.67
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
+  _isGrounded: 0
 --- !u!114 &4824154035906991343
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -309,7 +310,7 @@ Transform:
   m_GameObject: {fileID: 3256855158477464321}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.656, z: 0}
+  m_LocalPosition: {x: 0, y: -0.171, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

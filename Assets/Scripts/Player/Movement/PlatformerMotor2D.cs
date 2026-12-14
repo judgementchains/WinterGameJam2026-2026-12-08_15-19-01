@@ -20,7 +20,7 @@ public class PlatformerMotor2D : MonoBehaviour
 
     private Rigidbody2D _rb;
     private float _horizontalInput;
-    private bool _isGrounded;
+    public bool _isGrounded;
     private Animator animator;
     private bool jumped;
     private SantaCommandReceiver command;
@@ -84,6 +84,7 @@ public class PlatformerMotor2D : MonoBehaviour
         {
             _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, jumpForce);
             _isGrounded = false;
+            
             animator.SetBool("Jumped", false);
             if(command != null)
             {

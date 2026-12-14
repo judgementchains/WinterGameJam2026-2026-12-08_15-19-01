@@ -10288,6 +10288,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1854693534}
     m_Modifications:
+    - target: {fileID: 1123653656815930886, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
+      propertyPath: groundRadius.x
+      value: 1.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 1123653656815930886, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
+      propertyPath: groundRadius.y
+      value: 0.15
+      objectReference: {fileID: 0}
     - target: {fileID: 1269221449284793229, guid: 38ab214cadb17874bb3448c58bda02cb, type: 3}
       propertyPath: m_Name
       value: RoboSanta
