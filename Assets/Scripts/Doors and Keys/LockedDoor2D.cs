@@ -37,32 +37,32 @@ public class LockedDoor2D : MonoBehaviour
         ApplyDoorState(false);
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        TryUnlock(other);
-    }
+    //private void OnTriggerEnter2D(Collider2D other)
+    //{
+    //    TryUnlock(other);
+    //}
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        TryUnlock(collision.collider);
-    }
+    //private void OnCollisionEnter2D(Collision2D collision)
+    //{
+    //    TryUnlock(collision.collider);
+    //}
 
-    private void TryUnlock(Collider2D other)
-    {
-        if (_isUnlocked) return;
+    //private void TryUnlock(Collider2D other)
+    //{
+    //    if (_isUnlocked) return;
+    //    Debug.Log("AAAAA");
+    //    KeyInventory2D inventory = other.GetComponentInParent<KeyInventory2D>();
+    //    if (inventory == null) return;
 
-        KeyInventory2D inventory = other.GetComponentInParent<KeyInventory2D>();
-        if (inventory == null) return;
+    //    if (!inventory.HasKey(requiredKeyType)) return;
 
-        if (!inventory.HasKey(requiredKeyType)) return;
+    //    if (consumeKeyOnUnlock)
+    //    {
+    //        inventory.ConsumeKey(requiredKeyType);
+    //    }
 
-        if (consumeKeyOnUnlock)
-        {
-            inventory.ConsumeKey(requiredKeyType);
-        }
-
-        Unlock();
-    }
+    //    Unlock();
+    //}
 
     public void Unlock()
     {
