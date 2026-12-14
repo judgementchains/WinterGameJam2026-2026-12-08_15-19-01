@@ -1,0 +1,608 @@
+fileFormatVersion: 2
+guid: 03e72895ccef0894494f266d97ddcaed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2421749710439048947
+    second: santa sprite v2 (3)_0
+  - first:
+      213: 686096710457767180
+    second: santa sprite v2 (3)_1
+  - first:
+      213: -1198112245160876984
+    second: santa sprite v2 (3)_2
+  - first:
+      213: -7976589137134555770
+    second: santa sprite v2 (3)_3
+  - first:
+      213: -2399635071119564196
+    second: santa sprite v2 (3)_4
+  - first:
+      213: 8413219000689974671
+    second: santa sprite v2 (3)_5
+  - first:
+      213: 1183462202401820439
+    second: santa sprite v2 (3)_6
+  - first:
+      213: -7813885233876795393
+    second: santa sprite v2 (3)_7
+  - first:
+      213: 8203354564818929989
+    second: santa sprite v2 (3)_8
+  - first:
+      213: 3327453173309507372
+    second: santa sprite v2 (3)_9
+  - first:
+      213: -8988868555391858105
+    second: santa sprite v2 (3)_10
+  - first:
+      213: -6402175585039073041
+    second: santa sprite v2 (3)_11
+  - first:
+      213: 7198053030893954059
+    second: santa sprite v2 (3)_12
+  - first:
+      213: 5324328490684262700
+    second: santa sprite v2 (3)_13
+  - first:
+      213: 6782718160470617450
+    second: santa sprite v2 (3)_14
+  - first:
+      213: 2620234486313980939
+    second: santa sprite v2 (3)_15
+  - first:
+      213: 2940476189638125926
+    second: santa sprite v2 (3)_16
+  - first:
+      213: -2434401231098666558
+    second: santa sprite v2 (3)_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 569
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0910662877346ed0800000000000000
+      internalID: -2421749710439048947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_1
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 579
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c053664b251858900800000000000000
+      internalID: 686096710457767180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 400
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844e32ac2437f5fe0800000000000000
+      internalID: -1198112245160876984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_3
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 579
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dead901767d4190800000000000000
+      internalID: -7976589137134555770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_4
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 400
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52695bdd98c2bed0800000000000000
+      internalID: -2399635071119564196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_5
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 579
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d51b12b12c1c470800000000000000
+      internalID: 8413219000689974671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_6
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 569
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f03435a908c6010800000000000000
+      internalID: 1183462202401820439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_7
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 579
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff7a1f87c08f8390800000000000000
+      internalID: -7813885233876795393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5498c92738b28d170800000000000000
+      internalID: 8203354564818929989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_9
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 400
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c270cd1180d7d2e20800000000000000
+      internalID: 3327453173309507372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a80378caf114380800000000000000
+      internalID: -8988868555391858105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_11
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 200
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe04110c937e627a0800000000000000
+      internalID: -6402175585039073041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_12
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 200
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04abdc381f94e360800000000000000
+      internalID: 7198053030893954059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_13
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 200
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c292ab28d80d3e940800000000000000
+      internalID: 5324328490684262700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_14
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d21760b3e012e50800000000000000
+      internalID: 6782718160470617450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_15
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 0
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0419f8f161fc5420800000000000000
+      internalID: 2620234486313980939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_16
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 169
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669efd1e38baec820800000000000000
+      internalID: 2940476189638125926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_17
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 0
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c127937af4473ed0800000000000000
+      internalID: -2434401231098666558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite v2 (3)_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 151
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a67a2fdcbf56f4892e8e9d1aca40c8
+      internalID: 121185180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a8d013fc43b67bf44820aad578c8c7bc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      santa sprite v2 (3)_0: -2421749710439048947
+      santa sprite v2 (3)_1: 686096710457767180
+      santa sprite v2 (3)_10: -8988868555391858105
+      santa sprite v2 (3)_11: -6402175585039073041
+      santa sprite v2 (3)_12: 7198053030893954059
+      santa sprite v2 (3)_13: 5324328490684262700
+      santa sprite v2 (3)_14: 6782718160470617450
+      santa sprite v2 (3)_15: 2620234486313980939
+      santa sprite v2 (3)_16: 2940476189638125926
+      santa sprite v2 (3)_17: -2434401231098666558
+      santa sprite v2 (3)_18: 121185180
+      santa sprite v2 (3)_2: -1198112245160876984
+      santa sprite v2 (3)_3: -7976589137134555770
+      santa sprite v2 (3)_4: -2399635071119564196
+      santa sprite v2 (3)_5: 8413219000689974671
+      santa sprite v2 (3)_6: 1183462202401820439
+      santa sprite v2 (3)_7: -7813885233876795393
+      santa sprite v2 (3)_8: 8203354564818929989
+      santa sprite v2 (3)_9: 3327453173309507372
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
