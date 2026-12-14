@@ -84,10 +84,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   spin: 1
-  spinSpeed: 360
-  moveBetweenPoints: 1
-  moveSpeed: 3
-  waitAtEndpoint: 0.2
+  spinSpeed: 720
+  moveBetweenPoints: 0
+  moveSpeed: 0
+  waitAtEndpoint: 0
   pointA: {fileID: 0}
   pointB: {fileID: 0}
   localOffsetA: {x: -2, y: 0}
@@ -182,7 +182,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 9
   m_Sprite: {fileID: -4897775353270534128, guid: 6e79fa35a90912b48b55fa9b1f869615, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
