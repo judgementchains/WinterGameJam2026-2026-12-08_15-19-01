@@ -85,7 +85,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spin: 1
   spinSpeed: 720
-  moveBetweenPoints: 0
+  moveBetweenPoints: 1
   moveSpeed: 0
   waitAtEndpoint: 0
   pointA: {fileID: 0}
