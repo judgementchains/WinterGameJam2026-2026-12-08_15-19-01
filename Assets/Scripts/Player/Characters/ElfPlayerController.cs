@@ -13,17 +13,26 @@ public class ElfPlayerController : MonoBehaviour
 
     private void Update()
     {
-        float moveInput = Input.GetAxisRaw("Horizontal");
-
-        _motor.SetHorizontalMove(moveInput);
-
-        if (Input.GetButtonDown("Jump"))
+        if (!DeathZone2D._isRestarting && !GoalZone2D._isTriggered)
         {
-            _motor.TryJump();
+            float moveInput = Input.GetAxisRaw("Horizontal");
+
+            _motor.SetHorizontalMove(moveInput);
+
+            if (Input.GetButtonDown("Jump"))
+            {
+                _motor.TryJump();
+            }
+            animator.SetFloat("Movement", Mathf.Abs(moveInput));
+        }
+        else
+        {
+            _motor.SetHorizontalMove(0f);
+            animator.SetFloat("Movement", Mathf.Abs(0f));
         }
 
 
-        animator.SetFloat("Movement", Mathf.Abs(moveInput));
+        
         
     }
 }

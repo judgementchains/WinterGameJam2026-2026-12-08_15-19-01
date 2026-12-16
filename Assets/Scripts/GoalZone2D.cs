@@ -16,7 +16,8 @@ public class GoalZone2D : MonoBehaviour
     [SerializeField] private bool disableCharacterOnReach = false;
 
     public static bool _isTriggered;
-
+    public GameObject particles;
+    //private ElfPlayerController elf;
     private void Reset()
     {
         GetComponent<Collider2D>().isTrigger = true;
@@ -24,6 +25,7 @@ public class GoalZone2D : MonoBehaviour
     private void Start()
     {
         _isTriggered = false;
+        //elf = GameObject.FindGameObjectWithTag("Player").GetComponent<ElfPlayerController>();
     }
 
 #if UNITY_EDITOR
@@ -48,8 +50,18 @@ public class GoalZone2D : MonoBehaviour
         {
             characterRoot.gameObject.SetActive(false);
         }
-
+        DeathZone2D._isRestarting = true;
         _isTriggered = true;
+        if (particles != null)
+        {
+            particles.SetActive(true);
+        }
+        
+        //if(elf != null)
+        //{
+        //    elf.gameObject.GetComponent<PlatformerMotor2D>().SetHorizontalMove(0f);
+        //    elf.enabled = false;
+        //}
         StartCoroutine(LoadNextSceneAfterDelay());
     }
 
