@@ -116,11 +116,12 @@ MonoBehaviour:
   moveSpeed: 10
   jumpForce: 20
   groundCheck: {fileID: 3261898641512164734}
-  groundRadius: {x: 0.3, y: 0.06}
+  groundRadius: 0.15
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
   _isGrounded: 0
+  CoyoteTime: 0.12
 --- !u!114 &6098263135573642948
 MonoBehaviour:
   m_ObjectHideFlags: 0

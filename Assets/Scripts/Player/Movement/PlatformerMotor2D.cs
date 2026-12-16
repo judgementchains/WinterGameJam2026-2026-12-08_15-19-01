@@ -26,6 +26,8 @@ public class PlatformerMotor2D : MonoBehaviour
     private SantaCommandReceiver command;
     public float CurrentHorizontalInput => _horizontalInput;
     public bool IsGrounded => _isGrounded;
+    public float CoyoteTime = 0;
+    private float CoyoteTimer;
 
     private void Awake()
     {
@@ -38,7 +40,21 @@ public class PlatformerMotor2D : MonoBehaviour
     {
         if (groundCheck != null)
         {
-            _isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundRadius, groundLayer);
+            
+            if(Physics2D.OverlapCircle(groundCheck.position, groundRadius, groundLayer))
+            {
+                _isGrounded = true;
+                CoyoteTimer = CoyoteTime;
+            }
+            else
+            {
+                CoyoteTimer -= Time.deltaTime;
+                if (CoyoteTimer < 0 || jumped)
+                {
+                    CoyoteTimer = 0;
+                    _isGrounded = false;
+                }
+            }
         }
         else
         {
