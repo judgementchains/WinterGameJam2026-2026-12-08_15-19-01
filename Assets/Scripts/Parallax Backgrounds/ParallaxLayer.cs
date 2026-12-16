@@ -27,6 +27,6 @@ public class ParallaxLayer : MonoBehaviour
     private void Update()
     {
         float offset = (santa.transform.position.x - playerStartPos) * parallaxFactor;
-        rend.material.SetTextureOffset("_MainTex".ToString(), new Vector2(offset, 0f));
+        rend.sharedMaterial.SetTextureOffset("_MainTex".ToString(), new Vector2(offset, 0f));
     }
 }

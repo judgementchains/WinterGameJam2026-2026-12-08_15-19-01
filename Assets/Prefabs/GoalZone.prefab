@@ -94,7 +94,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nextScene: {fileID: 102900000, guid: 5f04c643d42ea104fb9f2c850a883447, type: 3}
   nextSceneName: Level1
-  loadDelay: 5
+  loadDelay: 0
   disableCharacterOnReach: 0
   particles: {fileID: 0}
 --- !u!1 &5090170759926201987
@@ -172,7 +172,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_Sprite: {fileID: 21300000, guid: ca6e7c48faaa2e34e89c059d040a3e53, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
