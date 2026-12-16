@@ -69,33 +69,41 @@ public class ButtonFunction : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Switch)
+        if (!DeathZone2D._isRestarting || !GoalZone2D._isTriggered)
         {
-            if(Action == "left")
+            if (Switch)
             {
-                Command.MoveLeft();
+                if (Action == "left")
+                {
+                    Command.MoveLeft();
+                }
+                else if (Action == "right")
+                {
+                    Command.MoveRight();
+                }
+                else if (Action == "crouch")
+                {
+                    Command.Crouch();
+                }
+                SwitchRenderer.sprite = SwitchOn;
             }
-            else if(Action=="right")
+            else
             {
-                Command.MoveRight();
+                SwitchRenderer.sprite = SwitchOff;
             }
-            else if(Action == "crouch")
+            if (Action == "jump" && Command.jump)
             {
-                Command.Crouch();
+                SwitchRenderer.sprite = SwitchOn;
             }
-            SwitchRenderer.sprite = SwitchOn;
+            else if (Action == "jump" && !Command.jump)
+            {
+                SwitchRenderer.sprite = SwitchOff;
+            }
         }
         else
         {
-            SwitchRenderer.sprite = SwitchOff;
+            Command.StopHorizontal();
         }
-        if(Action == "jump" && Command.jump)
-        {
-            SwitchRenderer.sprite = SwitchOn;
-        }
-        else if(Action == "jump" && !Command.jump)
-        {
-            SwitchRenderer.sprite = SwitchOff;
-        }
+        
     }
 }

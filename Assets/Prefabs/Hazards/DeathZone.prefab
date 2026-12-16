@@ -148,4 +148,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   restartDelay: 0.75
-  disableCharacterOnDeath: 1
+  disableCharacterOnDeath: 0

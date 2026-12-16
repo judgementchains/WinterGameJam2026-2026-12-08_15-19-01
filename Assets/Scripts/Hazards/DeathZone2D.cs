@@ -6,29 +6,41 @@ using UnityEngine.SceneManagement;
 public class DeathZone2D : MonoBehaviour
 {
     [SerializeField] private float restartDelay = 0.75f;
-    [SerializeField] private bool disableCharacterOnDeath = true;
+    [SerializeField] private bool disableCharacterOnDeath = false;
 
-    private bool _isRestarting;
+    public static bool _isRestarting;
+    public Animator Santa;
+    public GameObject particles;
 
     private void Reset()
     {
         GetComponent<Collider2D>().isTrigger = true;
     }
-
+    private void Start()
+    {
+        _isRestarting = false;
+    }
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (_isRestarting) return;
 
         Transform characterRoot = GetCharacterRoot(other);
         if (characterRoot == null) return;
-
+        if (Santa != null)
+        {
+            Santa.SetTrigger("Dead");
+        }
         if (disableCharacterOnDeath)
         {
+            Instantiate(particles, characterRoot.transform.position, characterRoot.transform.rotation);
             characterRoot.gameObject.SetActive(false);
         }
-
+        characterRoot.gameObject.GetComponent<PlatformerMotor2D>().SetHorizontalMove(0f);
+        //characterRoot.gameObject.GetComponent<PlatformerMotor2D>().enabled = false;
         _isRestarting = true;
-        Time.timeScale = 0f;
+        GoalZone2D._isTriggered = true;
+
+        //Time.timeScale = 0f;
         StartCoroutine(RestartLevelAfterDelay());
     }
 

@@ -15,11 +15,15 @@ public class GoalZone2D : MonoBehaviour
     [SerializeField] private float loadDelay = 0.75f;
     [SerializeField] private bool disableCharacterOnReach = false;
 
-    private bool _isTriggered;
+    public static bool _isTriggered;
 
     private void Reset()
     {
         GetComponent<Collider2D>().isTrigger = true;
+    }
+    private void Start()
+    {
+        _isTriggered = false;
     }
 
 #if UNITY_EDITOR

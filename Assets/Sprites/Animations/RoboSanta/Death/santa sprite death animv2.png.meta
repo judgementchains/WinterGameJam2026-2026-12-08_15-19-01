@@ -1,0 +1,731 @@
+fileFormatVersion: 2
+guid: 0b3120d8bd7e87042901e8c1660a8668
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6976046876136349230
+    second: santa sprite death animv2_0
+  - first:
+      213: 5872897568723978258
+    second: santa sprite death animv2_1
+  - first:
+      213: -6798049925476838570
+    second: santa sprite death animv2_2
+  - first:
+      213: 7508277389966877882
+    second: santa sprite death animv2_3
+  - first:
+      213: 1578098990286712606
+    second: santa sprite death animv2_4
+  - first:
+      213: -235160593475975189
+    second: santa sprite death animv2_5
+  - first:
+      213: -5268698743844773084
+    second: santa sprite death animv2_6
+  - first:
+      213: -5227771849006943754
+    second: santa sprite death animv2_7
+  - first:
+      213: -2326564986919228034
+    second: santa sprite death animv2_8
+  - first:
+      213: 4586748158607749606
+    second: santa sprite death animv2_9
+  - first:
+      213: 40787785955314922
+    second: santa sprite death animv2_10
+  - first:
+      213: 4499925485784537250
+    second: santa sprite death animv2_11
+  - first:
+      213: 6686549526894829028
+    second: santa sprite death animv2_12
+  - first:
+      213: -6767363546973680253
+    second: santa sprite death animv2_13
+  - first:
+      213: 5020718265111303504
+    second: santa sprite death animv2_14
+  - first:
+      213: -1720038688734363849
+    second: santa sprite death animv2_15
+  - first:
+      213: -8443849470841503716
+    second: santa sprite death animv2_16
+  - first:
+      213: -8852243413710731995
+    second: santa sprite death animv2_17
+  - first:
+      213: 9005730260146289091
+    second: santa sprite death animv2_18
+  - first:
+      213: -5137607975401490392
+    second: santa sprite death animv2_19
+  - first:
+      213: -6043037981427565334
+    second: santa sprite death animv2_20
+  - first:
+      213: -1158275128957611389
+    second: santa sprite death animv2_21
+  - first:
+      213: 1215992406253082662
+    second: santa sprite death animv2_22
+  - first:
+      213: -8596601220511157137
+    second: santa sprite death animv2_23
+  - first:
+      213: -4708890963520937836
+    second: santa sprite death animv2_24
+  - first:
+      213: -7171255756313507436
+    second: santa sprite death animv2_25
+  - first:
+      213: 1663619166820955765
+    second: santa sprite death animv2_26
+  - first:
+      213: -6553026830520350745
+    second: santa sprite death animv2_27
+  - first:
+      213: 1894414182397034232
+    second: santa sprite death animv2_28
+  - first:
+      213: -286582545933305274
+    second: santa sprite death animv2_29
+  - first:
+      213: -840768023008282647
+    second: santa sprite death animv2_30
+  - first:
+      213: -650665696767311919
+    second: santa sprite death animv2_31
+  - first:
+      213: 5997616758215600666
+    second: santa sprite death animv2_32
+  - first:
+      213: -3531195923801794802
+    second: santa sprite death animv2_33
+  - first:
+      213: 7147203876410055464
+    second: santa sprite death animv2_34
+  - first:
+      213: 7665703384553786781
+    second: santa sprite death animv2_35
+  - first:
+      213: 5001125993855575372
+    second: santa sprite death animv2_36
+  - first:
+      213: -8249136932419786323
+    second: santa sprite death animv2_37
+  - first:
+      213: -5403249271120899609
+    second: santa sprite death animv2_38
+  - first:
+      213: 6152508893727887498
+    second: santa sprite death animv2_39
+  - first:
+      213: 5494375446606161700
+    second: santa sprite death animv2_40
+  - first:
+      213: 9064994677849708980
+    second: santa sprite death animv2_41
+  - first:
+      213: -8541260935513359299
+    second: santa sprite death animv2_42
+  - first:
+      213: 8970066975246297219
+    second: santa sprite death animv2_43
+  - first:
+      213: 5865049964773042519
+    second: santa sprite death animv2_44
+  - first:
+      213: -3674869571651768456
+    second: santa sprite death animv2_45
+  - first:
+      213: 3270796522801327614
+    second: santa sprite death animv2_46
+  - first:
+      213: -2223094990060539642
+    second: santa sprite death animv2_47
+  - first:
+      213: 4964354947179620452
+    second: santa sprite death animv2_48
+  - first:
+      213: -1367484338537920965
+    second: santa sprite death animv2_49
+  - first:
+      213: -8364850545486474865
+    second: santa sprite death animv2_50
+  - first:
+      213: -1918027557208061729
+    second: santa sprite death animv2_51
+  - first:
+      213: -5366776948962158378
+    second: santa sprite death animv2_52
+  - first:
+      213: 5620926445698604637
+    second: santa sprite death animv2_53
+  - first:
+      213: -4779965641405877731
+    second: santa sprite death animv2_54
+  - first:
+      213: -7642896118054616519
+    second: santa sprite death animv2_55
+  - first:
+      213: -226840241893995857
+    second: santa sprite death animv2_56
+  - first:
+      213: 5764985230988400616
+    second: santa sprite death animv2_57
+  - first:
+      213: -1342629635009969749
+    second: santa sprite death animv2_58
+  - first:
+      213: 6950373315841866738
+    second: santa sprite death animv2_59
+  - first:
+      213: 8219090770898489040
+    second: santa sprite death animv2_60
+  - first:
+      213: 8416094475368119743
+    second: santa sprite death animv2_61
+  - first:
+      213: -4587947233429107335
+    second: santa sprite death animv2_62
+  - first:
+      213: -5386702487141408550
+    second: santa sprite death animv2_63
+  - first:
+      213: -3212093462757840064
+    second: santa sprite death animv2_64
+  - first:
+      213: 9196352053552371547
+    second: santa sprite death animv2_65
+  - first:
+      213: 7931124366044118239
+    second: santa sprite death animv2_66
+  - first:
+      213: 7921157405964208185
+    second: santa sprite death animv2_67
+  - first:
+      213: 3671491261129892485
+    second: santa sprite death animv2_68
+  - first:
+      213: 1332649116693786231
+    second: santa sprite death animv2_69
+  - first:
+      213: -8331957960803410413
+    second: santa sprite death animv2_70
+  - first:
+      213: -8390313122845586287
+    second: santa sprite death animv2_71
+  - first:
+      213: 4610100560955086920
+    second: santa sprite death animv2_72
+  - first:
+      213: -8592065664654771613
+    second: santa sprite death animv2_73
+  - first:
+      213: 8870891425785270222
+    second: santa sprite death animv2_74
+  - first:
+      213: 3922767057884923514
+    second: santa sprite death animv2_75
+  - first:
+      213: -6988083882641139214
+    second: santa sprite death animv2_76
+  - first:
+      213: -8291365939607802804
+    second: santa sprite death animv2_77
+  - first:
+      213: 4268651631310939487
+    second: santa sprite death animv2_78
+  - first:
+      213: 4363131663540358926
+    second: santa sprite death animv2_79
+  - first:
+      213: 1574211091908010554
+    second: santa sprite death animv2_80
+  - first:
+      213: -2074401368595294346
+    second: santa sprite death animv2_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: santa sprite death animv2_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1200
+        width: 150
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4a2107182c23860800000000000000
+      internalID: 7508277389966877882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_4
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1200
+        width: 200
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f2178aba886e510800000000000000
+      internalID: 1578098990286712606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1000
+        width: 270
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec8a057648e09000800000000000000
+      internalID: 40787785955314922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_13
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 1000
+        width: 340
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dc4b485be7512a0800000000000000
+      internalID: -6767363546973680253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_23
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 800
+        width: 540
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f643eb79cbcb2b880800000000000000
+      internalID: -8596601220511157137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_27
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 800
+        width: 630
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e70b3b21d8fe05a0800000000000000
+      internalID: -6553026830520350745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_51
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 600
+        width: 440
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8043f491cc165e0800000000000000
+      internalID: -1918027557208061729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_53
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 600
+        width: 250
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ed67842da810e40800000000000000
+      internalID: 5620926445698604637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_63
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 400
+        width: 350
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0293fb0a69e35b0800000000000000
+      internalID: -5386702487141408550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_65
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 400
+        width: 290
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b575c65e77100af70800000000000000
+      internalID: 9196352053552371547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_78
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 200
+        width: 290
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f552e2ada0c4d3b30800000000000000
+      internalID: 4268651631310939487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_79
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 200
+        width: 150
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f05919125fc8c30800000000000000
+      internalID: 4363131663540358926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: santa sprite death animv2_81
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 150
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6771b4722fe3633e0800000000000000
+      internalID: -2074401368595294346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 55d387a6b1d09784aa2fc4179e8eed62
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      santa sprite death animv2_0: -6976046876136349230
+      santa sprite death animv2_1: 5872897568723978258
+      santa sprite death animv2_10: 40787785955314922
+      santa sprite death animv2_11: 4499925485784537250
+      santa sprite death animv2_12: 6686549526894829028
+      santa sprite death animv2_13: -6767363546973680253
+      santa sprite death animv2_14: 5020718265111303504
+      santa sprite death animv2_15: -1720038688734363849
+      santa sprite death animv2_16: -8443849470841503716
+      santa sprite death animv2_17: -8852243413710731995
+      santa sprite death animv2_18: 9005730260146289091
+      santa sprite death animv2_19: -5137607975401490392
+      santa sprite death animv2_2: -6798049925476838570
+      santa sprite death animv2_20: -6043037981427565334
+      santa sprite death animv2_21: -1158275128957611389
+      santa sprite death animv2_22: 1215992406253082662
+      santa sprite death animv2_23: -8596601220511157137
+      santa sprite death animv2_24: -4708890963520937836
+      santa sprite death animv2_25: -7171255756313507436
+      santa sprite death animv2_26: 1663619166820955765
+      santa sprite death animv2_27: -6553026830520350745
+      santa sprite death animv2_28: 1894414182397034232
+      santa sprite death animv2_29: -286582545933305274
+      santa sprite death animv2_3: 7508277389966877882
+      santa sprite death animv2_30: -840768023008282647
+      santa sprite death animv2_31: -650665696767311919
+      santa sprite death animv2_32: 5997616758215600666
+      santa sprite death animv2_33: -3531195923801794802
+      santa sprite death animv2_34: 7147203876410055464
+      santa sprite death animv2_35: 7665703384553786781
+      santa sprite death animv2_36: 5001125993855575372
+      santa sprite death animv2_37: -8249136932419786323
+      santa sprite death animv2_38: -5403249271120899609
+      santa sprite death animv2_39: 6152508893727887498
+      santa sprite death animv2_4: 1578098990286712606
+      santa sprite death animv2_40: 5494375446606161700
+      santa sprite death animv2_41: 9064994677849708980
+      santa sprite death animv2_42: -8541260935513359299
+      santa sprite death animv2_43: 8970066975246297219
+      santa sprite death animv2_44: 5865049964773042519
+      santa sprite death animv2_45: -3674869571651768456
+      santa sprite death animv2_46: 3270796522801327614
+      santa sprite death animv2_47: -2223094990060539642
+      santa sprite death animv2_48: 4964354947179620452
+      santa sprite death animv2_49: -1367484338537920965
+      santa sprite death animv2_5: -235160593475975189
+      santa sprite death animv2_50: -8364850545486474865
+      santa sprite death animv2_51: -1918027557208061729
+      santa sprite death animv2_52: -5366776948962158378
+      santa sprite death animv2_53: 5620926445698604637
+      santa sprite death animv2_54: -4779965641405877731
+      santa sprite death animv2_55: -7642896118054616519
+      santa sprite death animv2_56: -226840241893995857
+      santa sprite death animv2_57: 5764985230988400616
+      santa sprite death animv2_58: -1342629635009969749
+      santa sprite death animv2_59: 6950373315841866738
+      santa sprite death animv2_6: -5268698743844773084
+      santa sprite death animv2_60: 8219090770898489040
+      santa sprite death animv2_61: 8416094475368119743
+      santa sprite death animv2_62: -4587947233429107335
+      santa sprite death animv2_63: -5386702487141408550
+      santa sprite death animv2_64: -3212093462757840064
+      santa sprite death animv2_65: 9196352053552371547
+      santa sprite death animv2_66: 7931124366044118239
+      santa sprite death animv2_67: 7921157405964208185
+      santa sprite death animv2_68: 3671491261129892485
+      santa sprite death animv2_69: 1332649116693786231
+      santa sprite death animv2_7: -5227771849006943754
+      santa sprite death animv2_70: -8331957960803410413
+      santa sprite death animv2_71: -8390313122845586287
+      santa sprite death animv2_72: 4610100560955086920
+      santa sprite death animv2_73: -8592065664654771613
+      santa sprite death animv2_74: 8870891425785270222
+      santa sprite death animv2_75: 3922767057884923514
+      santa sprite death animv2_76: -6988083882641139214
+      santa sprite death animv2_77: -8291365939607802804
+      santa sprite death animv2_78: 4268651631310939487
+      santa sprite death animv2_79: 4363131663540358926
+      santa sprite death animv2_8: -2326564986919228034
+      santa sprite death animv2_80: 1574211091908010554
+      santa sprite death animv2_81: -2074401368595294346
+      santa sprite death animv2_9: 4586748158607749606
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
