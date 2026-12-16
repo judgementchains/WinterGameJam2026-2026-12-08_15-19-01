@@ -9,9 +9,6 @@ EditorBuildSettings:
     path: Assets/Scenes/IlliaTest.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/Ending.unity
-    guid: 73009acbb4b832841a8295256c1b9265
-  - enabled: 1
     path: Assets/Scenes/Level1.unity
     guid: 5f04c643d42ea104fb9f2c850a883447
   - enabled: 1

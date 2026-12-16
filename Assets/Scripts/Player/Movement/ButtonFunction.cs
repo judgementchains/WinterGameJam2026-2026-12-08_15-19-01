@@ -55,6 +55,10 @@ public class ButtonFunction : MonoBehaviour
                 Command.Jump();
                 
             }
+            else if (Action == "quit")
+            {
+                Application.Quit();
+            }
             
         }
     }
