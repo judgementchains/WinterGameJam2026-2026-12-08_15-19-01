@@ -1,6 +1,8 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using HeyHeyThere.SceneTransitionsFree;
+
 #if UNITY_EDITOR
 using UnityEditor;
 #endif
@@ -99,6 +101,6 @@ public class GoalZone2D : MonoBehaviour
             Time.timeScale = 1f;
         }
 
-        SceneManager.LoadScene(nextSceneName);
+        SceneTransition.ChangeScene(nextSceneName, "dither");
     }
 }

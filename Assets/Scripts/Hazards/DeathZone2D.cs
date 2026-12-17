@@ -1,4 +1,5 @@
 using System.Collections;
+using HeyHeyThere.SceneTransitionsFree;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -67,7 +68,8 @@ public class DeathZone2D : MonoBehaviour
     {
         yield return new WaitForSecondsRealtime(restartDelay);
         Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        //SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        SceneTransition.ChangeScene(SceneManager.GetActiveScene().name, "dither");
     }
 
     private void OnDestroy()

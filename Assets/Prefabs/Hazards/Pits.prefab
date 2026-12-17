@@ -220,7 +220,7 @@ PrefabInstance:
       objectReference: {fileID: 2540787250839909030, guid: 6ec5ba7ecb1bd3f48b438b1c0b1b9ae7, type: 3}
     - target: {fileID: 5553094898365203651, guid: adf5c83f06de63249a5552d0550b3700, type: 3}
       propertyPath: restartDelay
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5553094898365203651, guid: adf5c83f06de63249a5552d0550b3700, type: 3}
       propertyPath: disableCharacterOnDeath
