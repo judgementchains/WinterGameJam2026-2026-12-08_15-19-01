@@ -9,6 +9,12 @@ EditorBuildSettings:
     path: Assets/Scenes/IlliaTest.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/Beginning.unity
+    guid: 66ddaed29448dd14f9d1a1a517d1b308
+  - enabled: 1
+    path: Assets/Scenes/Letter.unity
+    guid: 35d583b83aaff41449b39f1ce8cf8677
+  - enabled: 1
     path: Assets/Scenes/Level1.unity
     guid: 5f04c643d42ea104fb9f2c850a883447
   - enabled: 1
@@ -35,6 +41,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level9.unity
     guid: b7223f3acbbe4374d9aabd2c44a6b3c5
+  - enabled: 1
+    path: Assets/Scenes/Level10.unity
+    guid: 112504ba1d123204f846b0449b0527ab
+  - enabled: 1
+    path: Assets/Scenes/Level11.unity
+    guid: 797f5979fa366404f8b796dd5d10035a
+  - enabled: 1
+    path: Assets/Scenes/level 12boss.unity
+    guid: 921a6c0ef2a2880459c63a8b804517fc
+  - enabled: 1
+    path: Assets/Scenes/Ending.unity
+    guid: 73009acbb4b832841a8295256c1b9265
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

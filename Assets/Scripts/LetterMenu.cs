@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -10,7 +11,9 @@ public class LetterMenu : MonoBehaviour
 #endif
     [SerializeField] private string nextSceneName;
     [SerializeField] private float loadDelay = 0.75f;
-    private bool transitioning;
+    private bool transitioning = true;
+    private float timer = 5;
+    public TMP_Text text;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -20,9 +23,20 @@ public class LetterMenu : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.anyKey)
+        if(timer > 0)
+        {
+            timer -= Time.deltaTime;
+        }
+        if(timer <= 0)
+        {
+            transitioning = false;
+            timer = 0;
+            text.enabled = true;
+        }
+        if (Input.anyKey && !transitioning)
         {
             StartCoroutine(LoadNextSceneAfterDelay());
+            transitioning = true;
         }
     }
     private IEnumerator LoadNextSceneAfterDelay()

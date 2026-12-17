@@ -8,7 +8,7 @@ public class Sawblade2D : MonoBehaviour
 
     [Header("Patrol Settings")]
     [SerializeField] private bool moveBetweenPoints = false;
-    [SerializeField] private float moveSpeed = 3f;
+    public float moveSpeed = 3f;
     [SerializeField] private float waitAtEndpoint = 0.2f;
     [SerializeField] private Transform pointA;
     [SerializeField] private Transform pointB;
