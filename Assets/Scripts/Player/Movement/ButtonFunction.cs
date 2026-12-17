@@ -57,6 +57,7 @@ public class ButtonFunction : MonoBehaviour
             }
             else if (Action == "quit")
             {
+                SwitchRenderer.sprite = SwitchOn;
                 Application.Quit();
             }
             
