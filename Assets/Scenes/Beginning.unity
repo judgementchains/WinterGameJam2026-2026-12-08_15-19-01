@@ -37715,6 +37715,10 @@ PrefabInstance:
       value: quit
       objectReference: {fileID: 0}
     - target: {fileID: 3648964986164271516, guid: e74efd13975b24a4c9d79b5c122c0c82, type: 3}
+      propertyPath: Toggle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3648964986164271516, guid: e74efd13975b24a4c9d79b5c122c0c82, type: 3}
       propertyPath: SwitchOn
       value: 
       objectReference: {fileID: 5752209344879454382, guid: 51e86c7dcfe466f46b946408d7de388f, type: 3}
